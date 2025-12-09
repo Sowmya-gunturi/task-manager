@@ -1,0 +1,73 @@
+/* Container */
+.home-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fffaf0; /* soft cream background */
+  font-family: "Inter", sans-serif;
+}
+
+/* Card */
+.home-card {
+  background: white;
+  padding: 50px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(242, 210, 82, 0.25); /* soft gold shadow */
+  max-width: 500px;
+}
+
+/* Title */
+.home-card h1 {
+  color: #bfa15f; /* gold text */
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+/* Button container */
+.home-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Gold button */
+.gold-btn {
+  background: #F2D252;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.gold-btn:hover {
+  background: #d9bc40;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(242, 210, 82, 0.3);
+}
+
+/* White button */
+.white-btn {
+  background: white;
+  color: #bfa15f;
+  border: 2px solid #F2D252;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.white-btn:hover {
+  background: #F2D252;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(242, 210, 82, 0.3);
+}

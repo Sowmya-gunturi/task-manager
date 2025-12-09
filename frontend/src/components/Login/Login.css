@@ -1,0 +1,84 @@
+/* Container */
+.login-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fffaf0; /* soft cream background */
+  font-family: "Inter", sans-serif;
+}
+
+/* Card */
+.login-card {
+  background: white;
+  padding: 40px 30px;
+  width: 380px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(242, 210, 82, 0.3); /* soft gold shadow */
+  text-align: center;
+}
+
+/* Title */
+.login-card h2 {
+  margin-bottom: 10px;
+  color: #F2D252; /* gold title */
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #8c7b57;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-card label {
+  display: block;
+  margin: 10px 0 6px;
+  text-align: left;
+  color: #8c7b57;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #e6d8a7;
+  border-radius: 10px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.login-card input:focus {
+  border-color: #F2D252;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #F2D252; /* gold button */
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-btn:hover {
+  background: #d9bc40;
+}
+
+/* Register text */
+.register-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #8c7b57;
+}
+
+.register-text a {
+  color: #F2D252;
+  text-decoration: none;
+  font-weight: 600;
+}

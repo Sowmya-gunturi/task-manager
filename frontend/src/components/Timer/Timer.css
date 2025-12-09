@@ -1,0 +1,144 @@
+/* ==================== GENERAL ==================== */
+.timer-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: "Inter", sans-serif;
+  background: #fffaf0;
+  min-height: 100vh;
+  color: #5c4a1f;
+}
+
+h2 {
+  text-align: center;
+  color: #F2D252;
+  font-size: 36px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+h3 {
+  color: #bfa15f;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* ==================== CARD ==================== */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(242, 210, 82, 0.15);
+}
+
+/* ==================== INPUTS ==================== */
+.inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.inputs input[type="text"],
+.inputs input[type="time"] {
+  flex: 1;
+  min-width: 150px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #e6d8a7;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.inputs input:focus {
+  border-color: #F2D252;
+}
+
+/* ==================== BUTTONS ==================== */
+button {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+button.gold-btn {
+  background: #F2D252;
+  color: white;
+}
+
+button.gold-btn:hover {
+  background: #d9bc40;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(242, 210, 82, 0.3);
+}
+
+button.white-btn {
+  background: white;
+  color: #bfa15f;
+  border: 2px solid #F2D252;
+}
+
+button.white-btn:hover {
+  background: #F2D252;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(242, 210, 82, 0.3);
+}
+
+/* ==================== TASK LIST ==================== */
+p {
+  background: white;
+  padding: 10px 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(242, 210, 82, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+p.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+p span button {
+  margin-left: 8px;
+}
+
+/* ==================== SUMMARY ==================== */
+.summary p {
+  margin: 6px 0;
+}
+
+hr {
+  border: 1px solid #e6d8a7;
+  margin: 20px 0;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 600px) {
+  .inputs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .inputs input,
+  .inputs button {
+    width: 100%;
+  }
+
+  p {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  p span button {
+    margin: 5px 5px 0 0;
+  }
+}
